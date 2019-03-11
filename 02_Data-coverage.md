@@ -51,6 +51,7 @@ For Terrestrial vertebrates
 ## 資料除錯
 1. 將變量(Year, Month, Latitude, Longitude, individual_count)轉為數值
 2. 若物種數=0 視為NA (n=0)
+3. 玉頸鴉
 
 ## 物種資訊
 ### 無物種資訊之紀錄
@@ -73,7 +74,7 @@ ie.: 紅領綠鸚鵡, 王氏樹蛙, 碧眼樹蛙, 斑脇秧雞, 短翅樹鶯（�
 `但是物種資訊可能有一堆問題呦 O_____<`   
 資料量：3,142,416  
 物種數：834
-
+@@@
 |    Project| nRecord| nSpecies|
 |:----------|-------:|--------:|
 |        BBS|  231115|      318|
