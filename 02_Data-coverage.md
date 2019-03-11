@@ -69,8 +69,8 @@ ie.: 紅領綠鸚鵡, 王氏樹蛙, 碧眼樹蛙, 斑脇秧雞, 短翅樹鶯（�
 
 ### 比對 TaiBNET 名錄
 #### 可對上物種資訊之紀錄
-`D:/Chun/Analysis/RRR/Dataset/data_coverage_201801219.rds`
-`但是物種資訊可能有一堆問題呦 O_____<`  
+`D:/Chun/Analysis/RRR/Dataset/data_coverage_201801219.rds`  
+`但是物種資訊可能有一堆問題呦 O_____<`   
 資料量：3,142,416  
 物種數：834
 
