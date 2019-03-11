@@ -12,7 +12,7 @@ For Terrestrial vertebrates
 - 蒐集資訊：
     Species, Year, Month, Longitude, Latitude, Event ID, (Individual count)
 
-## 匯入所有資料集  (已個別對過物種名錄)
+## 匯入所有資料集  (已個別對過物種名錄與初步除錯)
 `D:/Chun/Analysis/RRR/Dataset/Ori_Dataset.rds`
 1. 國家公園(~2016)  
 2. eBird (2000/01~2017/12) (ebd)  
@@ -29,7 +29,7 @@ For Terrestrial vertebrates
    11. 外來種斑腿樹蛙控制與監測計畫(Inv)  
    12. 花蓮縣平地造林區森林性動物監測計畫(HLC)    
 
-## Summary  
+### Summary  
 `* #Species 依據 accepted_name_code`
 
 |   Project|     #Record|  #Species|
@@ -48,6 +48,10 @@ For Terrestrial vertebrates
 |        RK|       22553|       376|
 |   **Sum**|     3150526|       842|
 
+## 資料除錯
+1. 將變量(Year, Month, Latitude, Longitude, individual_count)轉為數值
+2. 若物種數=0 視為NA (n=0)
+
 ## 物種資訊
 ### 無物種資訊之紀錄
 資料量：8,110  
@@ -63,26 +67,58 @@ ie.: 紅領綠鸚鵡, 王氏樹蛙, 碧眼樹蛙, 斑脇秧雞, 短翅樹鶯（�
 |     TBN|       1|        1|
 |      RK|      50|        1|
 
-## 比對 TaiBNET 名錄
-### 可對上物種資訊之紀錄
+### 比對 TaiBNET 名錄
+#### 可對上物種資訊之紀錄
 `D:/Chun/Analysis/RRR/Dataset/data_coverage_201801219.rds`
-`但是物種資訊有一堆問題呦 O_____<`  
+`但是物種資訊可能有一堆問題呦 O_____<`  
 資料量：3,142,416  
 物種數：834
 
-|    Project|  #Record| #Species|
-|-----------|--------:|--------:|
-|        BBS|   231115|      318|
-|       Frog|    37813|       33|
-|    Augu101|    14719|      138|
-|    Augu102|     8545|      131|
-|        Inv|      835|        1|
-|        HLC|     1512|      121|
-|        ebd|   977670|      572|
-|       CWBF|  1772241|      566|
-| Forest.4th|     6483|      159|
-|      CY.ML|     8954|       33|
-|        TBN|    60026|      460|
-|         RK|    22503|      375|
+|    Project| nRecord| nSpecies|
+|:----------|-------:|--------:|
+|        BBS|  231115|      318|
+|       Frog|   37813|       33|
+|    Augu101|   14719|      138|
+|    Augu102|    8545|      131|
+|        Inv|     835|        1|
+|        HLC|    1512|      121|
+|        ebd|  977670|      572|
+|       CWBF| 1772241|      573|
+| Forest.4th|    6483|      159|
+|      CY.ML|    8954|       33|
+|        TBN|   60026|      460|
+|         RK|   22503|      375|
 
+### 刪除跳海點位
+對照至 臺灣陸域網格系統，以移除異常點位
+資料量：3,136,271  
+物種數：834
+
+|    Project| nRecord| nSpecies|
+|:----------|-------:|--------:|
+|        BBS|  231115|      318|
+|       Frog|   37813|       33|
+|    Augu101|   14719|      138|
+|    Augu102|    8545|      131|
+|        Inv|     835|        1|
+|        HLC|    1509|      121|
+|        ebd|  976263|      570|
+|       CWBF| 1767506|      572|
+| Forest.4th|    6483|      159|
+|      CY.ML|    8954|       33|
+|        TBN|   60026|      460|
+|         RK|   22503|      375|
+
+#### 物種資訊
+|  class| #order| #family| #genus| #Species|
+|:------|------:|-------:|------:|--------:|
+|    鳥綱|     21|      90|    279|      632|
+|  哺乳綱|      9|      21|     52|       71|
+|  爬蟲綱|      2|      17|     45|       93|
+|  兩生綱|      2|       7|     22|       38|
+
+|   | is_alien| is_invasive| is_endemic|
+|:--|--------:|-----------:|----------:|
+|1  |51       |40          |167        |
+|0  |782      |793         |666        |
 
