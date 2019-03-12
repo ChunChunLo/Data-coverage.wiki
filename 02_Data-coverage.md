@@ -13,7 +13,7 @@ For Terrestrial vertebrates
     Species, Year, Month, Longitude, Latitude, Event ID, (Individual count)
 
 ## 匯入所有資料集  (已個別對過物種名錄與初步除錯)
-`D:/Chun/Analysis/RRR/Dataset/Ori_Dataset.rds`
+`D:/Chun/Analysis/RRR/Dataset/Ori_Dataset.rds`  
 1. 國家公園(~2016)  
 2. eBird (2000/01~2017/12) (ebd)  
 3. 中華民國野鳥學會資料庫CWBF (2017) (CWBF)  
@@ -30,7 +30,7 @@ For Terrestrial vertebrates
    12. 花蓮縣平地造林區森林性動物監測計畫(HLC)    
 
 ### Summary  
-`* #Species 依據 accepted_name_code`
+`* #Species 依據 accepted_name_code`  
 資料量：3,150,526  
 物種數：842
 
