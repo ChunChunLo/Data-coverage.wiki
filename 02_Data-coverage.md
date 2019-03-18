@@ -42,7 +42,7 @@ For Terrestrial vertebrates
 |      Frog|      37,832|        35|
 |   Augu101|      14,719|       138|
 |   Augu102|       8,545|       131|
-|       Inv|        ,835|         1|
+|       Inv|         835|         1|
 |       HLC|       1,512|       121|
 |       ebd|     977,694|       574|
 |      CWBF|   1,780,254|       571|
